@@ -1,0 +1,19 @@
+.logo{
+
+    animation:pop 1.5s ease;
+
+}
+
+@keyframes pop{
+
+0%{
+transform:scale(.4);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}

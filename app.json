@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Tiiphula",
+    "slug": "tiiphula",
+    "scheme": "tiiphula",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A4D92"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tiiphula.app"
+    },
+    "android": {
+      "package": "com.tiiphula.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router"]
+  }
+}

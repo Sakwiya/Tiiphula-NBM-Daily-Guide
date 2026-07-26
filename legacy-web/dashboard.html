@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tiiphula Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="notch"></div>
+
+<div class="screen">
+
+
+<div class="header">
+
+<h2>Tiiphula</h2>
+
+<p>Arise & Serve</p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard">
+
+
+<div class="welcome">
+
+<h1>Welcome!</h1>
+
+<p>Choose a learning topic below.</p>
+
+</div>
+
+
+<div class="menu">
+
+
+<div class="card" onclick="showInfo('culture')">
+⭐
+<span>Our Culture Drivers</span>
+</div>
+
+
+<div class="card" onclick="showInfo('winning')">
+🚀
+<span>Our Ways of Winning</span>
+</div>
+
+
+<div class="card" onclick="showInfo('behaviour')">
+🏆
+<span>Our True Blue Behaviours</span>
+</div>
+
+
+<div class="card" onclick="showInfo('leading')">
+👥
+<span>Our Ways of Leading</span>
+</div>
+
+
+<div class="card" onclick="showInfo('symbols')">
+💙
+<span>Our Symbols & Rituals</span>
+</div>
+
+
+<div class="card" onclick="showInfo('enablers')">
+🏛️
+<span>Our Key Enablers</span>
+</div>
+
+
+<div class="card" onclick="showInfo('purpose')">
+📖
+<span>Our Purpose</span>
+</div>
+
+
+<div class="card" onclick="showInfo('values')">
+📍
+<span>Our Core Values</span>
+</div>
+
+
+<div class="card" onclick="showInfo('centres')">
+🏢
+<span>Service Centres</span>
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- INFORMATION PAGE -->
+
+
+<div id="information" style="display:none;">
+
+    <h1 id="title"></h1>
+
+    <div class="content-card">
+
+        <h2 id="slideTitle"></h2>
+
+        <p id="slideText"></p>
+
+    </div>
+
+    <div class="controls">
+
+        <button onclick="prevSlide()">⬅ Previous</button>
+
+        <button onclick="nextSlide()">Next ➡</button>
+
+    </div>
+
+    <button class="back" onclick="goBack()">
+        ⬅ Back
+    </button>
+
+</div>
+
+
+<script>
+
+let slides = [];
+let currentSlide = 0;
+
+function showInfo(topic){
+
+    currentSlide = 0;
+
+    if(topic=="culture"){
+
+        document.getElementById("title").innerHTML="Our Culture Drivers";
+
+        slides=[
+        {
+            title:"Our Culture Drivers",
+            text:"We operate in a cut-throat business environment where established competitors are strengthening and now players are entering."
+        },
+        {
+            title:"Our Culture Drivers",
+            text:" We serve a savvy customer base that assert its expectations and rights, and boldly calls us out on negative experience."
+        },
+        {
+            title:"Our Culture Drivers",
+            text:"We have witnessed a deterioration of the customer service track recird-the back is bleeding customers and business."
+        },
+        {
+            title:"Our Culture Drivers",
+            text:"We have also created a perception externally that National Bank of Malawi is only for theelite, and internally that is is too big to fall."
+        },
+        {
+            title:"Our Culture Drivers",
+            text:"We have tolerated a non-selling and reactive take-to-market approach business has looked for us instead of us looking for busines. We have created a command leadership model that has disempowered and alienated staff, as well as a non-account approach to execution."
+        }
+
+        ];
+
+    }
+
+    if(topic=="winning"){
+
+        document.getElementById("title").innerHTML="Our Ways of Winning";
+
+        slides=[
+        {
+            title:"Our ways of Winning",
+            text:"We will act innovetively and boldly on the Market when it comes to products and services."
+        },
+        {
+            title:"Our ways of Winning",
+            text:"We will excute with Ruthless speed and precision."
+        },
+        {
+            title:"Our ways of Winning",
+            text:"We will build a service value chain that delivers."
+        },
+        {
+            title:"Our ways of Winning",
+            text:"We will build a Listening Bank that seeks and decisively acts on customer issues."
+        }
+        ];
+
+    }
+
+    if(topic=="behaviour"){
+
+        document.getElementById("title").innerHTML="Our True Blue Behaviours";
+
+        slides=[
+        {
+            title:"Our True Blue Behaviours",
+            text:"We Foster and sustain Positivity Energy, and fun at work we care about the health(wellbeing) of our staff. We recruit,progress, and reward on merit: Overall, we make decisions strictly on merit. We hold courageous conversations; we genuinely Empower our staff to contribute,decide, and act"
+        },
+        {
+            title:"Our True Blue Behaviours",
+            text:"We meet or call and talk; Where we have to use email, we use it the right way. we are also professional and respectful in all our communications. We are Driven to Serve and to support, based on a clear understanding of who my customer is, and what their need is"
+        },
+        {
+            title:"Our True Blue Behaviours",
+            text:"We are Nuts About the Customers; everything stops; we go above and beyond the minimum, we are Heroic when it comes to customer Service."
+        },
+        {
+            title:"Our True Blue Behaviours",
+            text:"We are Fast to Market on all projects we execute with Ruthless Speed and Discipline."
+        }
+        ];
+
+    }
+
+    if(topic=="leading"){
+
+        document.getElementById("title").innerHTML="Our Ways of Leading";
+
+        slides=[
+        {
+            title:"Our Ways of Leading",
+            text:"A visible, hands-on leadership that engages the frontlines"
+        },
+        {
+            title:"Our Ways of Leading",
+            text:"Leadership that is highly consultative and genuinely listens to both peers and subordinates."
+        },
+        {
+            title:"Our Ways of Leading",
+            text:"A strong commitment to call out indiscipline and non-performance, and to act fairly but very decisively on it."
+        }
+        ];
+
+    }
+
+    if(topic=="symbols"){
+
+        document.getElementById("title").innerHTML="Our Symbols & Rituals";
+
+        slides=[
+        {
+            title:"Our Symbols & Rituals",
+            text:"TipulaDay - At the anniversary of our new culture launch, we will celebrate and reaffirm our true blue behaviours. Arise & Serve, Tiiphula! Theme Song - We will celebrate our culture through our theme song it touches our hearts. Pulicly Displayed Management Commitmenets a reference ffor management accountability for our true blue behaviours.Divisional True Blue Promises - Publicly displayed commitments to serve our identified customers clearly."
+        },
+        {
+            title:"Our Symbols & Rituals",
+            text:"Formal True Blue Promises Check-ins - Every division holds formal, periodic check-ins and team building interactions with clients and/or partners to align service/support. Acknowledgment and Celebration of True Blue Heroes - Employees who exhibit and positively influence true blue behaviours."
+        },
+        {
+            title:"Our Symbols & Rituals",
+            text:"Participation in key Events through Service Centers HODs and Head Office Managers participate in key events through service centers rather than Head Office. Visibility of Our Culture Relevant collateral is visible during launch, anniversaries, and all other days in-between."
+        }
+        ];
+
+    }
+
+    if(topic=="enablers"){
+
+        document.getElementById("title").innerHTML="Our Key Enablers";
+
+        slides=[
+        {
+            title:"Our Key Enablers",
+            text:"Digital Platforms, Systems, and Processes that deliver.A clearly articulated Internal Product Launch model that propagates deep product knowledge at customer-facing points.Superior Product Lifecycle Management capabilities. A well-functioning Customer Complaints Resolution system.Reward Structures that incentivize value chain teamwork."
+        },
+        {
+            title:"Our Key Enablers",
+            text:"A modern Human Capital Acquisition Process driven by leading-edge standards, tools, and governance processes. An actionable People Capability Development Model that accelerates the growth, mobility, and progression of our staff"
+        },
+        {
+            title:"Our Key Enablers",
+            text:"Our Culture is managed as a standing deliverable on the Balanced Scorecards of Senior and Executive Managers."
+        }
+        ];
+
+    }
+
+    if(topic=="purpose"){
+
+        document.getElementById("title").innerHTML="Our Purpose";
+
+        slides=[
+        {
+            title:"Our Purpose",
+            text:"To provide the best financial services in Malawi and internationally, distinguished by outstanding service, product innovation, and sustained earnings.."
+        },
+        {
+            title:"Our Purpose",
+            text:"...."
+        },
+        {
+            title:"Our Purpose",
+            text:"...."
+        }
+        ];
+
+    }
+
+    if(topic=="values"){
+
+        document.getElementById("title").innerHTML="Our Core Values";
+
+        slides=[
+        {
+            title:"Our Core Values",
+            text:"Customer Centred.Integrity and Trust. ."
+        },
+        {
+            title:"Our Core Values",
+            text:"Team Work.Corporate."
+        },
+        {
+            title:"Our Core Values",
+            text:"Equal Opportunity Employer."
+        },
+        {
+            title:"Our Core Values",
+            text:"Employee Commitment."
+        },
+        {
+            title:"Our Core Values",
+            text:"Social Responsibility."
+        }
+        ];
+
+    }
+
+    if(topic=="centres"){
+
+        document.getElementById("title").innerHTML="Service Centres";
+
+        slides=[
+        {
+            title:"Branches",
+            text:"Providing banking services nationwide."
+        },
+        {
+            title:"Digital Channels",
+            text:"Mobile and online banking support."
+        },
+        {
+            title:"Customer Care",
+            text:"Helping customers resolve issues quickly."
+        }
+        ];
+
+    }
+
+    loadSlide();
+
+    document.getElementById("dashboard").style.display="none";
+    document.getElementById("information").style.display="block";
+}
+
+function loadSlide(){
+
+    document.getElementById("slideTitle").innerHTML=slides[currentSlide].title;
+    document.getElementById("slideText").innerHTML=slides[currentSlide].text;
+
+}
+
+function nextSlide(){
+
+    if(currentSlide<slides.length-1){
+
+        currentSlide++;
+
+        loadSlide();
+
+    }
+
+}
+
+function prevSlide(){
+
+    if(currentSlide>0){
+
+        currentSlide--;
+
+        loadSlide();
+
+    }
+
+}
+
+function goBack(){
+
+    document.getElementById("information").style.display="none";
+    document.getElementById("dashboard").style.display="block";
+
+}
+
+</script>
+
+
+</body>
+</html>
