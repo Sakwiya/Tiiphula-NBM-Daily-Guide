@@ -1,0 +1,376 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>Tiiphula &mdash; NBM Daily Guide Documentation</title>
+<!--[if gte mso 9]>
+<xml>
+<w:WordDocument>
+<w:View>Print</w:View>
+<w:Zoom>100</w:Zoom>
+<w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  @page Section1 {
+    size: 8.5in 11in;
+    margin: 1in 1in 1in 1in;
+    mso-header-margin: .5in;
+    mso-footer-margin: .5in;
+    mso-footer: f1;
+  }
+  div.Section1 { page: Section1; }
+  body {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 11pt;
+    color: #1a1a1a;
+    line-height: 1.4;
+  }
+  h1 {
+    font-family: Calibri, Arial, sans-serif;
+    color: #0A4D92;
+    font-size: 22pt;
+    border-bottom: 2pt solid #0A4D92;
+    padding-bottom: 4pt;
+    margin-top: 26pt;
+    page-break-before: always;
+  }
+  h1.no-break { page-break-before: avoid; }
+  h2 {
+    font-family: Calibri, Arial, sans-serif;
+    color: #0A4D92;
+    font-size: 15pt;
+    margin-top: 18pt;
+    margin-bottom: 6pt;
+  }
+  h3 {
+    font-family: Calibri, Arial, sans-serif;
+    color: #003366;
+    font-size: 12.5pt;
+    margin-top: 14pt;
+    margin-bottom: 4pt;
+  }
+  p { margin: 6pt 0; }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 8pt 0 14pt 0;
+  }
+  table, th, td {
+    border: 1pt solid #B9C6D6;
+  }
+  th {
+    background-color: #0A4D92;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    padding: 6pt 8pt;
+    font-size: 10.5pt;
+  }
+  td {
+    padding: 6pt 8pt;
+    vertical-align: top;
+    font-size: 10.5pt;
+  }
+  tr.alt td { background-color: #F2F6FB; }
+  code, .code {
+    font-family: Consolas, 'Courier New', monospace;
+    background-color: #F2F6FB;
+    padding: 1pt 4pt;
+    font-size: 10pt;
+  }
+  pre {
+    font-family: Consolas, 'Courier New', monospace;
+    background-color: #F2F6FB;
+    border: 1pt solid #D8E0EA;
+    padding: 8pt;
+    font-size: 9.5pt;
+    white-space: pre-wrap;
+  }
+  ul, ol { margin: 4pt 0 10pt 0; }
+  li { margin-bottom: 3pt; }
+  .cover {
+    text-align: center;
+    margin-top: 2in;
+  }
+  .cover h1 {
+    border: none;
+    page-break-before: avoid;
+    font-size: 30pt;
+    margin-bottom: 4pt;
+  }
+  .cover .subtitle {
+    font-size: 15pt;
+    color: #444444;
+    margin-bottom: 40pt;
+  }
+  .cover .meta {
+    font-size: 11pt;
+    color: #666666;
+  }
+  .note {
+    background-color: #FFF8E1;
+    border-left: 4pt solid #E0A800;
+    padding: 8pt 12pt;
+    margin: 10pt 0;
+    font-size: 10.5pt;
+  }
+  .toc a { color: #0A4D92; text-decoration: none; }
+  .toc-entry { margin: 4pt 0; font-size: 11.5pt; }
+  .toc-sub { margin-left: 18pt; font-size: 10.5pt; color: #333; }
+</style>
+</head>
+<body>
+<div class="Section1">
+
+<!-- COVER PAGE -->
+<div class="cover">
+  <h1 class="no-break">Tiiphula</h1>
+  <div class="subtitle">NBM Daily Guide &mdash; Project &amp; User Documentation</div>
+  <p class="meta">React Native / Expo Mobile Application</p>
+  <p class="meta">Version 1.0.0</p>
+  <p class="meta">Document date: 28 July 2026</p>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<h1 class="no-break">Table of Contents</h1>
+<div class="toc">
+  <div class="toc-entry">Part A &mdash; Technical Documentation</div>
+  <div class="toc-entry toc-sub">1. Overview</div>
+  <div class="toc-entry toc-sub">2. Technology Stack</div>
+  <div class="toc-entry toc-sub">3. Project Structure</div>
+  <div class="toc-entry toc-sub">4. Screens &amp; Navigation Flow</div>
+  <div class="toc-entry toc-sub">5. Data Model</div>
+  <div class="toc-entry toc-sub">6. Running the Project</div>
+  <div class="toc-entry toc-sub">7. Building &amp; Publishing (EAS)</div>
+  <div class="toc-entry toc-sub">8. Editing Content</div>
+  <div class="toc-entry toc-sub">9. Notes on the Web-to-App Conversion</div>
+  <div class="toc-entry">Part B &mdash; User Guide</div>
+  <div class="toc-entry toc-sub">10. Getting Started</div>
+  <div class="toc-entry toc-sub">11. Entering Your Details</div>
+  <div class="toc-entry toc-sub">12. The Dashboard</div>
+  <div class="toc-entry toc-sub">13. Learning Topics</div>
+  <div class="toc-entry toc-sub">14. Service Centres &amp; Updates</div>
+  <div class="toc-entry toc-sub">15. Frequently Asked Questions</div>
+</div>
+
+<!-- PART A: TECHNICAL DOCUMENTATION -->
+<h1>Part A &mdash; Technical Documentation</h1>
+
+<h2>1. Overview</h2>
+<p>
+Tiiphula ("NBM Daily Guide") is a mobile learning and communication app built for
+National Bank of Malawi staff. It presents the bank's culture programme &mdash;
+Culture Drivers, Ways of Winning, True Blue Behaviours, Ways of Leading, Symbols
+&amp; Rituals, Key Enablers, Purpose, and Core Values &mdash; as a set of
+swipeable slide topics, and gives each service centre a feed of operational
+updates.
+</p>
+<p>
+The app is a React Native (Expo) rebuild of an original HTML/CSS/JavaScript
+prototype. The prototype is preserved unchanged in
+<span class="code">legacy-web/</span> for reference; it is not used at runtime.
+</p>
+
+<h2>2. Technology Stack</h2>
+<table>
+  <tr><th>Layer</th><th>Choice</th><th>Notes</th></tr>
+  <tr><td>Framework</td><td>React Native 0.81 + React 19</td><td>via Expo SDK 54</td></tr>
+  <tr class="alt"><td>Navigation</td><td>expo-router 6</td><td>File-based routing, native stack transitions</td></tr>
+  <tr><td>State</td><td>React Context</td><td><span class="code">src/UserContext.js</span> holds name &amp; service centre for the session</td></tr>
+  <tr class="alt"><td>Safe areas</td><td>react-native-safe-area-context</td><td>Replaces the old CSS notch/phone-frame mock-up</td></tr>
+  <tr><td>Gestures / screens</td><td>react-native-gesture-handler, react-native-screens</td><td>Required by expo-router's native stack</td></tr>
+  <tr class="alt"><td>Web target</td><td>react-native-web</td><td>App also runs in a browser via Metro's web bundler</td></tr>
+  <tr><td>Build &amp; distribution</td><td>EAS (Expo Application Services)</td><td>Configured in <span class="code">eas.json</span></td></tr>
+</table>
+
+<h2>3. Project Structure</h2>
+<table>
+  <tr><th>Path</th><th>Role</th><th>Replaces (legacy web)</th></tr>
+  <tr><td><span class="code">app/_layout.js</span></td><td>Root layout: providers, status bar, stack navigator config</td><td>&mdash;</td></tr>
+  <tr class="alt"><td><span class="code">app/index.js</span></td><td>Splash screen</td><td><span class="code">index.html</span> + <span class="code">style.css</span> + <span class="code">animations.css</span></td></tr>
+  <tr><td><span class="code">app/details.js</span></td><td>Name / service centre entry form</td><td><span class="code">details.html</span> + <span class="code">details.css</span></td></tr>
+  <tr class="alt"><td><span class="code">app/dashboard.js</span></td><td>Topic grid (home screen after login)</td><td><span class="code">#dashboard</span> in <span class="code">dashboard.html</span></td></tr>
+  <tr><td><span class="code">app/topic/[id].js</span></td><td>Slide viewer for a topic</td><td><span class="code">#information</span> + inline <span class="code">showInfo()</span> script</td></tr>
+  <tr class="alt"><td><span class="code">app/centres.js</span></td><td>Service centre updates feed</td><td>New screen, no legacy equivalent</td></tr>
+  <tr><td><span class="code">src/content.js</span></td><td>All topic slides, centre updates, and the service centre list</td><td>Inline data inside <span class="code">showInfo()</span></td></tr>
+  <tr class="alt"><td><span class="code">src/UserContext.js</span></td><td>Holds the current user's name and chosen centre</td><td>New</td></tr>
+  <tr><td><span class="code">src/theme.js</span></td><td>Shared colours and shadow styles</td><td>Shared CSS custom properties</td></tr>
+  <tr class="alt"><td><span class="code">src/components/Header.js</span></td><td>Shared top bar</td><td><span class="code">.header</span></td></tr>
+  <tr><td><span class="code">src/components/PrimaryButton.js</span></td><td>Reusable call-to-action button</td><td><span class="code">.btn</span> / <span class="code">.back</span></td></tr>
+  <tr class="alt"><td><span class="code">src/components/CentreSelect.js</span></td><td>Modal-sheet picker for service centre</td><td><span class="code">&lt;select&gt;</span></td></tr>
+  <tr><td><span class="code">legacy-web/</span></td><td>Archived original HTML/CSS/JS prototype</td><td>&mdash;</td></tr>
+</table>
+
+<h2>4. Screens &amp; Navigation Flow</h2>
+<p>Navigation is a native stack (<span class="code">expo-router</span>, <span class="code">Stack</span>) with headers hidden and a slide-from-right transition. The flow is linear from splash to dashboard, after which topics branch out and return.</p>
+<table>
+  <tr><th>#</th><th>Route</th><th>Screen</th><th>Reached from</th></tr>
+  <tr><td>1</td><td><span class="code">/</span></td><td>Splash</td><td>App launch</td></tr>
+  <tr class="alt"><td>2</td><td><span class="code">/details</span></td><td>Name &amp; service centre form</td><td>Splash &rarr; Continue</td></tr>
+  <tr><td>3</td><td><span class="code">/dashboard</span></td><td>Topic grid, greets user by name</td><td>Details &rarr; Continue (validated)</td></tr>
+  <tr class="alt"><td>4</td><td><span class="code">/topic/[id]</span></td><td>Slide viewer for the selected topic</td><td>Dashboard &rarr; tap a topic card</td></tr>
+  <tr><td>5</td><td><span class="code">/centres</span></td><td>Service centre updates feed</td><td>Dashboard &rarr; tap "Service Centres" card</td></tr>
+</table>
+<p>Both <span class="code">/topic/[id]</span> and <span class="code">/centres</span> have a Back control that returns to the dashboard.</p>
+
+<h2>5. Data Model</h2>
+<p>All content lives in <span class="code">src/content.js</span> and is imported by the screens &mdash; there is no backend or network call.</p>
+<h3>5.1 Topics</h3>
+<p>An array of eight topics (plus the Service Centres entry point), each with an id, icon, label, title, and a list of slides (<span class="code">{ title, text }</span>). <span class="code">getTopic(id)</span> looks one up for the slide viewer.</p>
+<table>
+  <tr><th>id</th><th>Label</th><th>Slides</th></tr>
+  <tr><td>culture</td><td>Our Culture Drivers</td><td>5</td></tr>
+  <tr class="alt"><td>winning</td><td>Our Ways of Winning</td><td>4</td></tr>
+  <tr><td>behaviour</td><td>Our True Blue Behaviours</td><td>4</td></tr>
+  <tr class="alt"><td>leading</td><td>Our Ways of Leading</td><td>3</td></tr>
+  <tr><td>symbols</td><td>Our Symbols &amp; Rituals</td><td>3</td></tr>
+  <tr class="alt"><td>enablers</td><td>Our Key Enablers</td><td>3</td></tr>
+  <tr><td>purpose</td><td>Our Purpose</td><td>4 (includes Why We Exist, Mission, Vision)</td></tr>
+  <tr class="alt"><td>values</td><td>Our Core Values</td><td>5</td></tr>
+  <tr><td>centres</td><td>Service Centres</td><td>Opens <span class="code">/centres</span> instead of the slide viewer</td></tr>
+</table>
+<h3>5.2 Service centre updates</h3>
+<p>
+<span class="code">centreUpdates</span> is a flat array of announcement cards, each with
+<span class="code">id</span>, <span class="code">sort</span> (YYYY-MM-DD, drives ordering),
+<span class="code">date</span> (display text), <span class="code">centre</span>,
+<span class="code">tag</span>, <span class="code">title</span>, and <span class="code">body</span>.
+<span class="code">updatesForCentre(centre)</span> returns every update addressed to
+<span class="code">'All Centres'</span> plus anything addressed to the given centre, newest first.
+The current seed data is placeholder content, not live announcements.
+</p>
+<h3>5.3 Service centres</h3>
+<p><span class="code">serviceCentres</span> is a flat list of 20 branch/centre names used to populate the picker on the details screen (Head Office, Lilongwe City Centre, Capital City, KIA, Gateway Mall, Kanengo, Mzuzu, Mzimba, Kasungu, Salima, Dedza, Ntcheu, Balaka, Mangochi, Zomba, Blantyre, Limbe, Thyolo, Mulanje, Karonga).</p>
+<h3>5.4 Session state</h3>
+<p><span class="code">UserContext</span> exposes <span class="code">name</span>, <span class="code">centre</span>, and <span class="code">setUser</span>. It is populated once on the details screen and read by the dashboard (greeting, update badge count) and the centres screen (filtering). State is in-memory only and resets when the app restarts.</p>
+
+<h2>6. Running the Project</h2>
+<pre>npm install      # install dependencies
+npm start         # start Metro; scan the QR code with Expo Go
+npm run android   # launch on a connected device/emulator
+npm run ios       # launch on a connected device/simulator (macOS)
+npm run web       # run in a browser via react-native-web</pre>
+<p>Requires Node.js and either the Expo Go app on a physical device, or an Android/iOS emulator. No environment variables or backend services are required &mdash; all data is bundled in the app.</p>
+
+<h2>7. Building &amp; Publishing (EAS)</h2>
+<p>Native builds are produced with EAS Build, configured in <span class="code">eas.json</span>:</p>
+<table>
+  <tr><th>Profile</th><th>Purpose</th></tr>
+  <tr><td>development</td><td>Development client build, internal distribution</td></tr>
+  <tr class="alt"><td>preview</td><td>Internal-distribution build for testing</td></tr>
+  <tr><td>production</td><td>Store-ready build, auto-incrementing version code</td></tr>
+</table>
+<p>App identifiers: iOS bundle id and Android package are both <span class="code">com.tiiphula.app</span> (see <span class="code">app.json</span>). A production build is submitted with the <span class="code">submit.production</span> profile.</p>
+
+<h2>8. Editing Content</h2>
+<p>Everything shown in the app is data-driven, so most updates are a text-only change in <span class="code">src/content.js</span> &mdash; no screen code needs to change.</p>
+<h3>8.1 Adding or changing a service centre update</h3>
+<p>Add an entry to the <span class="code">centreUpdates</span> array:</p>
+<pre>{
+  id: 'u7',                  // any unique string
+  sort: '2026-08-01',        // YYYY-MM-DD, drives ordering
+  date: '1 August 2026',     // shown on the card
+  centre: 'All Centres',     // a name from serviceCentres, or 'All Centres'
+  tag: 'Service',            // small pill label
+  title: 'Headline',
+  body: 'Full text of the update.',
+}</pre>
+<p>Setting <span class="code">centre</span> to <span class="code">'All Centres'</span> shows the update to every reader; setting it to a specific centre name restricts it to staff who picked that centre on the details screen.</p>
+<h3>8.2 Editing topic slides</h3>
+<p>Edit the relevant entry's <span class="code">slides</span> array inside the <span class="code">topics</span> list. Each slide is just <span class="code">{ title, text }</span>; the slide viewer paginates automatically based on array length.</p>
+
+<h2>9. Notes on the Web-to-App Conversion</h2>
+<ul>
+  <li>The <span class="code">.phone</span> / <span class="code">.notch</span> frame was a browser mock-up of a handset, so it has been removed &mdash; the device itself is now the frame, with safe-area insets handling the notch.</li>
+  <li>Navigation uses real native screen transitions instead of showing/hiding <span class="code">&lt;div&gt;</span> elements.</li>
+  <li>The details form now validates input and passes the name and service centre forward to the dashboard, which greets the user by name.</li>
+  <li><span class="code">purpose.html</span> was orphaned in the original site (nothing linked to it, and its stylesheet path was broken). Its Why We Exist / Mission / Vision copy now fills the three placeholder slides under the Our Purpose topic.</li>
+  <li>A duplicate "Zomba" entry in the service centre list was removed.</li>
+  <li>Slide text is reproduced verbatim from the source, including original typos.</li>
+  <li>Every screen is built to avoid clipping: the splash and details screens keep their logo in a flexible box so it shrinks before the button is pushed off-screen, and every screen sits inside a scrolling container as a fallback for large accessibility font sizes.</li>
+  <li>The HTML <span class="code">&lt;select&gt;</span> became a modal sheet component rather than a native picker, keeping the field a consistent 52pt tall on every platform (an inline iOS picker is roughly 200pt and would not fit the layout).</li>
+</ul>
+
+<div class="note">
+Reference: <span class="code">legacy-web/</span> contains the original, unmodified HTML/CSS/JS prototype this app was converted from. It is kept for historical reference only and is not built or run as part of the app.
+</div>
+
+<!-- PART B: USER GUIDE -->
+<h1>Part B &mdash; User Guide</h1>
+
+<h2>10. Getting Started</h2>
+<p>
+When you open Tiiphula, you'll see a short splash screen with the National
+Bank of Malawi branding while the app loads. It advances automatically to
+the details screen &mdash; no action is needed.
+</p>
+
+<h2>11. Entering Your Details</h2>
+<p>On the details screen you are asked for two things before you can continue:</p>
+<ol>
+  <li><b>Full Name</b> &mdash; type your name into the text field.</li>
+  <li><b>Service Centre</b> &mdash; tap the field to open a list of branches and service centres, then select the one you work at.</li>
+</ol>
+<p>
+If either field is left blank, tapping <b>Continue</b> shows a short message
+telling you what to fill in. Once both are provided, tapping <b>Continue</b>
+takes you to the dashboard.
+</p>
+
+<h2>12. The Dashboard</h2>
+<p>
+The dashboard greets you by name and shows a grid of topic cards. Tap any
+card to open it:
+</p>
+<ul>
+  <li>Our Culture Drivers</li>
+  <li>Our Ways of Winning</li>
+  <li>Our True Blue Behaviours</li>
+  <li>Our Ways of Leading</li>
+  <li>Our Symbols &amp; Rituals</li>
+  <li>Our Key Enablers</li>
+  <li>Our Purpose</li>
+  <li>Our Core Values</li>
+  <li>Service Centres</li>
+</ul>
+<p>
+If there are new updates for your service centre, the <b>Service Centres</b>
+card shows a small red badge with the number of updates waiting.
+</p>
+
+<h2>13. Learning Topics</h2>
+<p>
+Opening a topic card (other than Service Centres) takes you to a slide
+viewer. Each topic is a short series of slides you page through:
+</p>
+<ul>
+  <li>Use <b>Next &#10132;</b> to move forward and <b>&#11148; Previous</b> to move back.</li>
+  <li>The dots below the card show your position in the topic and how many slides remain.</li>
+  <li>The buttons grey out at the first and last slide.</li>
+  <li>Tap <b>&#11148; Back</b> at any time to return to the dashboard.</li>
+</ul>
+
+<h2>14. Service Centres &amp; Updates</h2>
+<p>Tapping the <b>Service Centres</b> card opens a feed of announcements:</p>
+<ul>
+  <li>Your chosen service centre is shown at the top of the screen.</li>
+  <li>By default you see updates addressed to your centre, plus anything addressed to <b>All Centres</b>.</li>
+  <li>Tap <b>All centres</b> at the top of the updates list to see every update from every centre; tap <b>My centre</b> to switch back.</li>
+  <li>Each update card shows a category tag, the date, a headline, the full text, and which centre it applies to.</li>
+  <li>If there are no updates to show, the screen displays a short message instead of an empty list.</li>
+</ul>
+
+<h2>15. Frequently Asked Questions</h2>
+<h3>Do I need an internet connection?</h3>
+<p>No. All learning content and updates are bundled with the app itself &mdash; nothing is downloaded at runtime.</p>
+<h3>Can I change my name or service centre later?</h3>
+<p>Your name and centre are only asked for once per app session. Restarting the app returns you to the details screen so you can re-enter them.</p>
+<h3>Why don't I see any updates?</h3>
+<p>Updates are targeted by service centre. If nothing has been published for your centre or for "All Centres," the updates list will be empty until new content is added.</p>
+<h3>Who do I contact to change the content?</h3>
+<p>Content changes (topic slides, service centre updates, or the list of centres) are made by the team maintaining the app &mdash; see Part A, Section 8, for how content is structured and updated.</p>
+
+</div>
+</body>
+</html>
